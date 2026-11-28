@@ -4,7 +4,7 @@
 
 I design AI agents, RAG knowledge systems, and enterprise workflow automations that remove manual bottlenecks, turn unstructured text into executive-ready data, and trace problems back to their root cause. My work has supported **9-figure+ cumulative commercial and operational workflows** and recovered **3,500+ hours per year** of team capacity.
 
-📍 [City, State] · 💼 Open to roles in **[AI Automation / Process Improvement / Business Systems]**
+📍 [North Atlanta/GA] · 💼 Open to roles in **[AI Automation / Process Improvement / Business Systems]**
 📫 [ChadMarshall10@gmail.com] · 🔗 [LinkedIn](https://www.linkedin.com/in/chad-marshall-a8393910)
 
 ---
