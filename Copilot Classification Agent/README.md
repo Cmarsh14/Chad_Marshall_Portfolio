@@ -1,10 +1,10 @@
-# Zero-Hallucination Claude RAG Knowledge Engine & Data Normalization Pipeline
+# Explainable AI Root-Cause Classification Engine
 
-### Curated RAG Grounding · Anti-Hallucination Guardrails · Adversarial Gap Auditing · Iterative Table & Schema Restructuring · Verified Master Knowledge Export
+### 3-Tier Point-of-Origin Taxonomy · 20-Page Diagnostic Decision-Tree Rulebook · Chain-of-Thought Reasoning · Counterfactual Runner-Up Analysis · 111-Case Ground-Truth Benchmark
 
-A full knowledge-engineering pipeline built in Anthropic Claude. I curated vetted source data into a RAG environment governed by strict instructions that forbid extrapolation, then ran systematic adversarial edge-case queries and used the model's explicit refusals to pinpoint exact holes in the underlying documentation. Each gap was closed and re-tested. In parallel, I ran multiple refinement passes that restructured dense, error-prone reference tables into standardized layouts optimized for both human readers and deterministic LLM retrieval. The finished, gap-free corpus was exported as a portable **master knowledge specification** that can power any downstream tool or workflow without further cleaning.
+An end-to-end process re-engineering and AI system built for a high-visibility initiative to prevent 8- to 9-figures in recurring operational adjustments. I audited the legacy taxonomy, hand-mapped 111 complex cases to create a ground-truth benchmark, authored a 20-page diagnostic rulebook that teaches an LLM to reason through decision trees instead of matching keywords, and packaged it into an auditable AI skill. For every case, the skill returns a 3-tier classification, an evidence-based justification, a confidence score, a counterfactual runner-up with the reason it was rejected, and targeted follow-up questions. It scaled a root-cause audit across **10,000+ historical cases (9-figure+ cumulative value)**.
 
-`Anthropic Claude` `RAG` `Anti-Hallucination Guardrails` `Adversarial Testing` `Data Normalization`
+`Generative AI` `Explainable AI` `Chain-of-Thought Reasoning` `Root-Cause Analysis` `Process Re-Engineering`
 
 ---
 
@@ -12,74 +12,88 @@ A full knowledge-engineering pipeline built in Anthropic Claude. I curated vette
 
 | | |
 |---|---|
-| **My Role** | Lead AI Knowledge Architect & Data Engineer |
-| **Pipeline** | Source curation → RAG indexing & stress-testing → gap remediation & table normalization → verified master export |
-| **Use Case** | Turning fragmented reference docs and dense tables into a hallucination-free single source of truth |
-| **Key Result** | A gap-free, portable knowledge base ready to plug into downstream tools and workflows |
+| **My Role** | Lead Process Architect & AI Skill Engineer |
+| **Scale** | 10,000+ historical commercial adjustment cases · 9-figure+ cumulative financial impact |
+| **Benchmark** | 111 complex cases (9-figures in adjustments) manually audited and mapped |
+| **Objective** | Uncover systemic process breakdowns and prevent 8- to 9-figures in recurring adjustments |
+| **Key Result** | Root-cause audit at a scale that would have taken thousands of hours of manual expert review |
 
 ---
 
 ## The Problem
 
-Organizational reference documents often have **undocumented knowledge gaps** and **dense, poorly formatted tables**. Off-the-shelf LLMs fill those gaps by guessing and misread tabular relationships. Without a systematic way to find missing context and standardize tables, raw documentation can't be trusted as ground truth for AI systems or automation.
+The legacy categorization system only recorded **symptoms** (*what* was wrong on the transaction record), not the **root cause** (*where* and *why* the upstream process failed). Without root causes, leadership couldn't design targeted prevention plans.
+
+On top of that, re-reading and re-classifying a backlog of 10,000+ historical cases under a new framework was impossible at human scale.
 
 ## The Solution
 
-### 1. Curated RAG Ingestion with Anti-Hallucination Guardrails
-I built a RAG environment in Claude containing **only vetted sources**, governed by system instructions that forbid extrapolating or guessing when information isn't in the context.
+### 1. Process Re-Engineering & 3-Tier Root-Cause Taxonomy
+I audited the gaps in the legacy system, manually mapped 111 historical cases, and partnered with AI to design a point-of-origin taxonomy:
 
-### 2. Gap Analysis Through Adversarial Querying
-I stress-tested the model with edge-case questions. Each time it refused to guess ("information not found in source"), that pinpointed an exact hole in the documentation. I closed each gap and re-tested.
+| Tier | Question It Answers |
+|---|---|
+| **Tier 1: Responsible Party** | Where in the organization did the handoff or action fail? |
+| **Tier 2: General Failure Category** | Which macro process stage broke down? |
+| **Tier 3: Specific Error Drill-Down** | What was the granular operational failure mode? |
 
-### 3. Iterative Table & Schema Optimization
-Over several refinement passes, I restructured hard-to-read reference tables into clean, standardized formats that work for both human readers and reliable LLM retrieval.
+### 2. 20-Page Diagnostic Reasoning Framework
+I wrote a 20-page methodology manual that trains the LLM to follow **sequential diagnostic decision trees** instead of naive keyword matching.
 
-### 4. Master Knowledge Base Export
-I compiled the finished, gap-free corpus into a portable, structured master specification that can serve as a plug-and-play data foundation for any downstream application.
+### 3. Explainable AI (XAI) Classification Skill
+I packaged the methodology into a reusable AI skill that enforces an auditable output for every case:
+
+- ✅ **Primary 3-tier classification**
+- 📝 **1-sentence evidence justification**
+- 📊 **Overall confidence score**
+- 🔄 **Counterfactual runner-up**: the second-best category and why it was ruled out
+- ❓ **Targeted follow-up questions** for ambiguous or incomplete writeups
 
 ## How It Works
 
 ```mermaid
 flowchart LR
-    A[Vetted source<br/>documents] --> B[Claude RAG with<br/>strict grounding rules]
-    B --> C[Adversarial<br/>edge-case queries]
-    C --> D{Answer found<br/>in sources?}
-    D -- No: model refuses to guess --> E[Gap identified]
-    E --> F[Update knowledge base<br/>& normalize tables]
-    F --> B
-    D -- Yes --> G[Verified master<br/>knowledge source]
+    A[Historical exception<br/>case writeup] --> B[AI Classification Skill]
+    R[20-page diagnostic<br/>rulebook] --> B
+    T[111-case ground-truth<br/>benchmark] --> B
+    B --> C{Decision-tree<br/>reasoning}
+    C --> D[Tier 1: Responsible Party]
+    D --> E[Tier 2: Failure Category]
+    E --> F[Tier 3: Specific Error]
+    F --> G[Explainable output:<br/>justification · confidence ·<br/>runner-up · follow-ups]
 ```
 
 ## Results
 
-- **Zero-hallucination domain knowledge base:** strict grounding rules plus closing every gap found in stress-testing eliminated AI fabrication.
-- **Readable, machine-ready tables:** legacy, error-prone tables became clean, standardized layouts that improved both human comprehension and retrieval accuracy.
-- **Portable single source of truth:** a verified, self-contained master specification that plugs directly into downstream workflows with no extra data cleaning.
+- **Unlocked classification of 10,000+ cases (9-figure+ value):** scaled a root-cause audit that would have required thousands of hours of manual expert review.
+- **Built a 111-case, 9-figure ground-truth benchmark:** grounded the skill in manually verified cases and a 20-page rulebook, giving high classification accuracy across initial production runs.
+- **Delivered auditable, "white-box" AI decisions:** confidence scores, justifications, and runner-up rejection logic replaced black-box guessing, giving executive leadership trusted data to target high-value process fixes.
 
 ## Tools Used
 
-- **Anthropic Claude:** curated RAG architecture, context grounding, anti-hallucination system guardrails
-- **Adversarial Knowledge Auditing:** iterative edge-case stress-testing and gap remediation
-- **Data & Schema Normalization:** iterative Markdown/tabular restructuring for machine and human readability
+- **Generative AI / Custom AI Classification Skill:** chain-of-thought diagnostic reasoning and structured output enforcement
+- **20-Page Process & Diagnostic Rulebook:** point-of-origin process mapping and non-keyword decision trees
+- **3-Tier Root-Cause Taxonomy:** Responsible Party → Failure Category → Specific Error
+- **Explainable AI Guardrails:** confidence scoring, counterfactual rejection logic, clarification prompting
 
 ## Visuals
 
 <!-- Save each screenshot into the images/ folder with the file name shown, then delete this comment. -->
 
-### RAG Sources & Anti-Hallucination System Instructions
-<!-- Curated knowledge sources and the system prompt enforcing strict grounding. -->
-![Claude RAG architecture and system prompt](images/b1-rag-architecture-prompt.png)
+### Point-of-Origin Process Map & 3-Tier Taxonomy
+<!-- Flowchart tracing an exception to its point of origin across the 3 tiers. -->
+![Process map and 3-tier taxonomy](images/a1-process-map-taxonomy.png)
 
-### Adversarial Gap-Detection Loop
-<!-- The model flagging a missing edge case, followed by the knowledge entry that fixed it. -->
-![Gap detection loop](images/b2-gap-detection-loop.png)
+### Excerpt from the 20-Page Diagnostic Rulebook
+<!-- A sample page or decision tree showing step-by-step reasoning instead of keyword matching. -->
+![Diagnostic rulebook excerpt](images/a2-rulebook-excerpt.png)
 
-### Before & After: Table Normalization
-<!-- Original hard-to-read table next to the clean restructured version. -->
-![Before and after table normalization](images/b3-table-before-after.png)
+### Explainable AI Output Card
+<!-- Your showstopper visual: a classified case with label, justification, confidence, runner-up and follow-up questions. -->
+![Explainable AI output card](images/a3-xai-output-card.png)
 
 ---
 
-> 🔒 Confidential details have been removed. Content shown is sanitized or illustrative.
+> 🔒 Confidential details have been removed. Case data shown is sanitized or illustrative.
 
 ← [Back to my profile](https://github.com/YOUR-USERNAME)
