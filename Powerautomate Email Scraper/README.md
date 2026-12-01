@@ -64,25 +64,6 @@ flowchart LR
 - **Google Gemini:** extraction model trained on 6 months of historical cases
 - **Microsoft Excel:** structured target schema and master dataset for executive visuals
 
-## Visuals
-
-<!-- Save each screenshot into the images/ folder with the file name shown, then delete this comment. -->
-
-### Power Automate Flow
-<!-- Screenshot of the flow: new email → HTML to text → create .txt in OneDrive → move email to Done. -->
-![Power Automate flow](images/d1-flow-architecture.png)
-
-### Before & After: Raw Text vs. Structured Excel
-<!-- Split view: wall of narrative text on the left, clean multi-row Excel table on the right. -->
-![Before and after transformation](images/d2-before-after.png)
-
-### Executive Visual
-<!-- A sample chart or dashboard built from the structured dataset (sanitized). -->
-![Executive visual](images/d3-executive-visual.png)
-
----
-
-> 🔒 Confidential details have been removed. Data shown is sanitized or illustrative.
 
 **Related project:** [Commercial Exception Text-Parsing Agent](https://github.com/YOUR-USERNAME/gemini-exception-parsing-agent)
 
