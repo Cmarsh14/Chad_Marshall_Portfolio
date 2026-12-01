@@ -76,24 +76,5 @@ flowchart LR
 - **3-Tier Root-Cause Taxonomy:** Responsible Party → Failure Category → Specific Error
 - **Explainable AI Guardrails:** confidence scoring, counterfactual rejection logic, clarification prompting
 
-## Visuals
 
-<!-- Save each screenshot into the images/ folder with the file name shown, then delete this comment. -->
-
-### Point-of-Origin Process Map & 3-Tier Taxonomy
-<!-- Flowchart tracing an exception to its point of origin across the 3 tiers. -->
-![Process map and 3-tier taxonomy](images/a1-process-map-taxonomy.png)
-
-### Excerpt from the 20-Page Diagnostic Rulebook
-<!-- A sample page or decision tree showing step-by-step reasoning instead of keyword matching. -->
-![Diagnostic rulebook excerpt](images/a2-rulebook-excerpt.png)
-
-### Explainable AI Output Card
-<!-- Your showstopper visual: a classified case with label, justification, confidence, runner-up and follow-up questions. -->
-![Explainable AI output card](images/a3-xai-output-card.png)
-
----
-
-> 🔒 Confidential details have been removed. Case data shown is sanitized or illustrative.
-
-← [Back to my profile](https://github.com/YOUR-USERNAME)
+← [Back to my profile](https://github.com/Cmarsh14/Chad_Marshall_Portfolio/blob/main/README.md)
