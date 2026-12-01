@@ -62,24 +62,5 @@ flowchart LR
 - **Adversarial Knowledge Auditing:** iterative edge-case stress-testing and gap remediation
 - **Data & Schema Normalization:** iterative Markdown/tabular restructuring for machine and human readability
 
-## Visuals
 
-<!-- Save each screenshot into the images/ folder with the file name shown, then delete this comment. -->
-
-### RAG Sources & Anti-Hallucination System Instructions
-<!-- Curated knowledge sources and the system prompt enforcing strict grounding. -->
-![Claude RAG architecture and system prompt](images/b1-rag-architecture-prompt.png)
-
-### Adversarial Gap-Detection Loop
-<!-- The model flagging a missing edge case, followed by the knowledge entry that fixed it. -->
-![Gap detection loop](images/b2-gap-detection-loop.png)
-
-### Before & After: Table Normalization
-<!-- Original hard-to-read table next to the clean restructured version. -->
-![Before and after table normalization](images/b3-table-before-after.png)
-
----
-
-> 🔒 Confidential details have been removed. Content shown is sanitized or illustrative.
-
-← [Back to my profile](https://github.com/YOUR-USERNAME)
+← [Back to my profile](https://github.com/Cmarsh14/Chad_Marshall_Portfolio/blob/main/README.md)
