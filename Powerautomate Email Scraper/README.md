@@ -67,4 +67,4 @@ flowchart LR
 
 **Related project:** [Commercial Exception Text-Parsing Agent](https://github.com/YOUR-USERNAME/gemini-exception-parsing-agent)
 
-← [Back to my profile](https://github.com/YOUR-USERNAME)
+← [Back to my profile](https://github.com/Cmarsh14/Chad_Marshall_Portfolio/blob/main/README.md)
