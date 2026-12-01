@@ -65,24 +65,5 @@ flowchart LR
 - **Microsoft Excel:** structured 25-column master analytical data source
 - **Human-in-the-Loop Validation:** QA governance layer
 
-## Visuals
 
-<!-- Save each screenshot into the images/ folder with the file name shown, then delete this comment. -->
-
-### Agent Prompt & 25-Column Schema Rules
-<!-- Snippet of the system instructions showing how amounts, dates, IDs and service lines are defined. -->
-![Gemini agent schema rules](images/c1-schema-rules.png)
-
-### 25-Column Structured Excel Output
-<!-- Wide view showing one unstructured paragraph mapped across 25 columns. -->
-![Structured Excel output](images/c2-excel-output.png)
-
-### Pipeline Architecture
-<!-- Diagram or sanitized view of .txt files → AI parser → HITL → master dataset. -->
-![Pipeline architecture](images/c3-pipeline-architecture.png)
-
----
-
-> 🔒 Confidential details have been removed. Data shown is sanitized or illustrative.
-
-← [Back to my profile](https://github.com/YOUR-USERNAME)
+← [Back to my profile](https://github.com/Cmarsh14/Chad_Marshall_Portfolio/blob/main/README.md)
