@@ -66,24 +66,5 @@ flowchart TB
 - **Microsoft Outlook:** legacy inbox workflow replaced and integrated
 - **Project & Process Management:** workflow mapping, requirements gathering, ROI quantification, end-to-end delivery
 
-## Visuals
 
-<!-- Save each screenshot into the images/ folder with the file name shown, then delete this comment. -->
-
-### Legacy vs. Future-State Process Map
-<!-- Optional: the Mermaid diagram above may be enough. Replace or supplement with your own process map. -->
-![Process map](images/e1-process-map.png)
-
-### One-Click Auto-Populated Email
-<!-- Raw case fields next to the auto-filled email draft (redact customer names). -->
-![Auto-populated email](images/e2-auto-email.png)
-
-### Unified Case Activity Timeline
-<!-- Salesforce activity feed showing inbound and outbound emails logged in one place. -->
-![Case activity timeline](images/e3-case-timeline.png)
-
----
-
-> 🔒 Confidential details have been removed. Screenshots are sanitized.
-
-← [Back to my profile](https://github.com/YOUR-USERNAME)
+← [Back to my profile](https://github.com/Cmarsh14/Chad_Marshall_Portfolio/blob/main/README.md)
